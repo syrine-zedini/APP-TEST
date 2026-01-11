@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Big Buck Bunny",
+    "description": "Public domain animated short movie.",
+    "url": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "likes": 0,
+    "dislikes": 0,
+    "views": 0
+  },
+  {
+    "id": 2,
+    "title": "Elephants Dream",
+    "description": "The first Blender Open Movie, creative commons.",
+    "url": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "likes": 0,
+    "dislikes": 0,
+    "views": 0
+  },
+  {
+    "id": 3,
+    "title": "For Bigger Blazes",
+    "description": "Sample video provided for tests.",
+    "url": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "likes": 0,
+    "dislikes": 0,
+    "views": 0
+  },
+  {
+    "id": 4,
+    "title": "For Bigger Escape",
+    "description": "Sample escape demo video.",
+    "url": "http://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "likes": 0,
+    "dislikes": 0,
+    "views": 0
+  }
+]
